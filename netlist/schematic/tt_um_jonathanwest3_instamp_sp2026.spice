@@ -43,8 +43,6 @@ R31 VGND uio_in[4] sky130_fd_pr__res_generic_m3 W=1 L=1
 R32 VGND uio_in[5] sky130_fd_pr__res_generic_m3 W=1 L=1
 R33 VGND uio_in[6] sky130_fd_pr__res_generic_m3 W=1 L=1
 R34 VGND uio_in[7] sky130_fd_pr__res_generic_m3 W=1 L=1
-R41 VGND ua[6] sky130_fd_pr__res_generic_m3 W=1 L=1
-R42 VGND ua[7] sky130_fd_pr__res_generic_m3 W=1 L=1
 R35 VGND uio_oe[0] sky130_fd_pr__res_generic_m3 W=1 L=1
 R36 VGND uio_oe[1] sky130_fd_pr__res_generic_m3 W=1 L=1
 R37 VGND uio_oe[2] sky130_fd_pr__res_generic_m3 W=1 L=1
