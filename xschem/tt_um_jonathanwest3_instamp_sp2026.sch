@@ -99,8 +99,6 @@ C {iopin.sym} -300 -220 0 0 {name=p48 lab=ua[2]}
 C {iopin.sym} -300 -200 0 0 {name=p49 lab=ua[3]}
 C {iopin.sym} -300 -180 0 0 {name=p50 lab=ua[4]}
 C {iopin.sym} -300 -160 0 0 {name=p51 lab=ua[5]}
-C {iopin.sym} -300 -140 0 0 {name=p52 lab=ua[6]}
-C {iopin.sym} -300 -120 0 0 {name=p1 lab=ua[7]}
 C {lab_pin.sym} 470 -430 0 1 {name=p2 sig_type=std_logic lab=ua[0]}
 C {lab_pin.sym} 470 -330 0 1 {name=p3 sig_type=std_logic lab=ua[1]}
 C {lab_pin.sym} 170 -410 0 0 {name=p9 sig_type=std_logic lab=ua[2]}
@@ -344,3 +342,5 @@ W=1
 L=1
 model=res_generic_m3
 mult=1}
+C {iopin.sym} -300 -140 0 0 {name=p1 lab=ua[6]}
+C {iopin.sym} -300 -120 0 0 {name=p52 lab=ua[7]}
